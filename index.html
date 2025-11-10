@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Co-op Runs Counter</title>
+        <style>
+        
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f4f8;
+            flex-direction: column; 
+        }
+
+        #container {
+            text-align: center;
+            padding: 30px;
+            border-radius: 12px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        #output {
+            margin-top: 20px;
+            font-size: 5em; 
+            font-weight: bold;
+            color: #2c3e50;
+            min-height: 1.2em; 
+        }
+
+        input, button {
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+    </style>
+        <script
+            src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.js"></script>
+    </head>
+    <body>
+        <div id="container">
+            <h1>Co-op Runs Counter</h1>
+
+            <input type="text" id="playerInput"
+                placeholder="Enter Username or ID">
+
+            <button id="submitButton">Get Runs</button>
+
+            <div id="output">
+                0
+            </div>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>
